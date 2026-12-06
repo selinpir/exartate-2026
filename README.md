@@ -178,3 +178,4 @@ Kaynak kodlarının herkese açık olması, açık kaynak lisansı verildiği an
 ---
 
 **eXartate 2026 | How attached were you?**# exartate-2026
+# exartate-2026
