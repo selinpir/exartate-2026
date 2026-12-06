@@ -1,51 +1,81 @@
-# Hukuki Dokümantasyon / Legal Documentation
+# Hukuki Bilgilendirme / Legal Information
 
-Son inceleme / Last review: 6 Aralık 2026 / 6 December 2026
+Son güncelleme / Last updated: 6 Aralık 2026
 
-Bu belge yayıma hazırlık notudur; hukuki görüş, mutlak güvenlik, anonimlik veya mevzuata uyum garantisi değildir. / This document is a publication-readiness record, not legal advice or a guarantee of absolute security, anonymity or legal compliance.
+## Türkçe
 
-## Veri sorumlusu / Data controller
+### Veri gizliliği
 
-- Selin Pir
-- `exartateex@gmail.com`
+eXartate 2026, Twitter/X arşivlerini kullanıcının kendi cihazında analiz eden bağımsız bir web uygulamasıdır.
 
-## İşleme katmanlarının ayrımı / Separation of processing layers
+- Arşivler ve analiz sonuçları tarayıcı içerisinde işlenir.
+- Arşiv içeriği uygulama sunucularına gönderilmez.
+- Kullanıcı hesabı, veritabanı veya kalıcı arşiv depolama sistemi kullanılmaz.
+- Paylaşım görselleri kullanıcının cihazında oluşturulur.
 
-1. **Yerel arşiv analizi / Local archive analysis:** Arşiv içeriği ve analiz sonuçları kullanıcının tarayıcısında Web Worker ile işlenir. Mevcut uygulama bu içeriği proje sahibine, Cloudflare'a veya başka bir uygulama sunucusuna göndermez ve kalıcı depolamaya yazmaz.
-2. **Statik barındırma / Static hosting:** Cloudflare Workers Free (Static Assets) yalnızca derlenmiş statik dosyaları sunmak için esas alınmıştır. Pages Functions, KV, veritabanı, Web Analytics, uygulama backend'i veya kullanıcı arşivi alan bir endpoint kullanılmaz.
-3. **Teknik erişim verileri / Technical access data:** Cloudflare, site isteklerini sunarken IP adresi, trafik yönlendirme verisi, sistem yapılandırması ve istek/güvenlik meta verileri gibi teknik verileri işleyebilir. Bu veriler arşiv içeriği ve yerel analiz sonuçlarından farklıdır.
+### Barındırma
 
-The archive and derived reports remain in the browser's working memory. Cloudflare may separately process limited technical access data required to serve and secure the static site. These two processing contexts must not be described as the same data flow.
+Uygulama, Cloudflare Workers Static Assets üzerinden sunulmaktadır. Cloudflare, hizmetin sağlanması ve güvenliği amacıyla IP adresi ve istek meta verileri gibi teknik erişim bilgilerini işleyebilir.
 
-## Politika tutarlılığı / Policy consistency
+Bu teknik veriler, kullanıcının Twitter/X arşivinden ve analiz sonuçlarından ayrıdır.
 
-- Gizlilik politikası, KVKK/GDPR aydınlatması, kullanım koşulları ve yükleme ekranı yerel analiz ile hosting erişim verilerini ayrı açıklar.
-- Veri sorumlusu ve iletişim bilgileri korunmuştur.
-- Kullanıcı yalnızca kullanmaya yetkili olduğu arşivi seçmeli ve paylaşım kartını yayımlamadan önce incelemelidir.
-- Eğlence amaçlı analizler bilimsel değerlendirme veya gerçek tahmin olarak sunulmaz.
-- Bağımsız proje ve marka sahipliği beyanları korunmuştur.
-- Üçüncü taraf bildirimlerinin kanonik kaynağı `public/THIRD_PARTY_LICENSES.txt` dosyasıdır; dosya değiştirilmemiştir.
+Teknik erişim verilerinin saklama süreleri, uluslararası aktarımı ve ilgili hukuki dayanaklar için projeye özgü değerlendirme henüz tamamlanmamıştır.
 
-## Yayın engelleri / Publication blockers
+### Kullanım koşulları
 
-| Durum   | Konu                                      | Gerekli doğrulama                                                                                                                                                                                                                                                                                           |
-| ------- | ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| PENDING | Teknik erişim kayıtlarının saklama süresi | Cloudflare Workers Free (Static Assets) proje hesabındaki etkin ürünler, log erişimi/yapılandırması ve bağlayıcı hizmet koşulları üzerinden kesin süre belirlenmeli. Genel Cloudflare metinlerindeki “limited period” ifadesi proje için kesin süre kabul edilmemeli.                                                         |
-| PENDING | Yurt dışı aktarım mekanizması             | Aktarım ülkeleri/alıcıları, Cloudflare ve alt işleyen rolleri, güncel Self-Serve sözleşmesi ile DPA'nın proje hesabına uygulanması ve KVKK/GDPR kapsamındaki mekanizma/ek güvenceler doğrulanmalı. DPA'da bir mekanizmanın bulunması, proje için kendiliğinden yeterli veya uygulanabilir kabul edilmemeli. |
-| PENDING | Nihai hukuki dayanak değerlendirmesi      | Teknik erişim verileri için meşru menfaat değerlendirmesi ve gerektiğinde dengeleme testi, gerçek production alan adı/yapılandırması üzerinden tamamlanmalı.                                                                                                                                                |
+Kullanıcılar yalnızca erişim ve kullanım yetkisine sahip oldukları arşivleri analiz etmelidir. Oluşturulan görsellerin paylaşımından kullanıcı sorumludur.
 
-Bu PENDING maddeler tamamlanmadan hukuki metinler “nihai” veya “mevzuata tam uyumlu” olarak sunulmamalıdır.
+Analizler bilgilendirme ve eğlence amaçlıdır; bilimsel veya psikolojik değerlendirme niteliği taşımaz.
 
-## Kısa SSS / Short FAQ
+eXartate 2026, X Corp. veya Twitter ile bağlantılı, onlar tarafından desteklenen ya da onaylanan bir ürün değildir. İlgili markalar kendi sahiplerine aittir.
 
-- **Arşiv yükleniyor mu? / Is the archive uploaded?** Mevcut uygulama akışında hayır; analiz cihazdaki Web Worker içinde yapılır. / Not in the current flow; analysis runs in a Web Worker on the device.
-- **Cloudflare ne işliyor? / What does Cloudflare process?** Arşivi değil, statik siteyi sunmaya ilişkin sınırlı teknik erişim verilerini işleyebilir. / Not the archive; it may process limited technical access data used to serve the static site.
-- **Tam anonimlik veya güvenlik garantisi var mı? / Is anonymity or security guaranteed?** Hayır. / No.
-- **PNG ne olur? / What happens to the PNG?** Tarayıcıda oluşturulur; indirilen veya paylaşılan kopyaların yönetimi kullanıcıya ve hedef platforma aittir. / It is generated in the browser; downloaded or shared copies are controlled by the user and receiving platform.
+### İletişim
 
-## Resmî Cloudflare kaynakları / Official Cloudflare sources
+Proje sahibi ve veri sorumlusu: Selin Pir
 
-- [Cloudflare Workers pricing](https://developers.cloudflare.com/pages/functions/pricing/) — statik asset istekleri Free ve ücretli planlarda ücretsiz/sınırsız; Functions ayrı bir çalışma modelidir.
-- [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/) — son kullanıcı trafiğinde IP, trafik yönlendirme ve sistem yapılandırması gibi teknik veriler işlenebilir.
-- [Cloudflare GDPR FAQ](https://www.cloudflare.com/trust-hub/gdpr/) — teknik metadata ABD ve Avrupa'da sınırlı bir süre işlenebilir; proje için kesin saklama süresi vermez.
-- [Cloudflare Customer DPA](https://www.cloudflare.com/cloudflare-customer-dpa/) — aktarım hükümleri içerir; proje hesabına uygulanabilirliği ayrıca doğrulanmalıdır.
+Gizlilik, kişisel veri hakları ve diğer hukuki talepler için: exartateex@gmail.com
+
+---
+
+## English
+
+### Data privacy
+
+eXartate 2026 is an independent web application that analyzes Twitter/X archives directly on the user's device.
+
+- Archives and analysis results are processed within the browser.
+- Archive contents are not uploaded to application servers.
+- No user accounts, databases or persistent archive storage are used.
+- Shareable images are generated locally.
+
+### Hosting
+
+The application is hosted through Cloudflare Workers Static Assets. Cloudflare may process technical access information, including IP addresses and request metadata, to provide and secure its services.
+
+This technical information is separate from users' Twitter/X archives and analysis results.
+
+The project-specific assessment of technical data retention, international transfers and applicable legal bases has not yet been completed.
+
+### Terms of use
+
+Users should only analyze archives they are authorized to access and use. Users are responsible for sharing generated images.
+
+Analyses are provided for informational and entertainment purposes and do not constitute scientific or psychological assessments.
+
+eXartate 2026 is not affiliated with, endorsed by or sponsored by X Corp. or Twitter. All respective trademarks belong to their owners.
+
+### Contact
+
+Project owner and data controller: Selin Pir
+
+Privacy, data protection rights and legal inquiries: exartateex@gmail.com
+
+---
+
+## References
+
+- [Cloudflare Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/)
+- [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/)
+- [Cloudflare Data Processing Addendum](https://www.cloudflare.com/cloudflare-customer-dpa/)
+- [Cloudflare GDPR Information](https://www.cloudflare.com/trust-hub/gdpr/)
+- [Third-Party Licenses](../public/THIRD_PARTY_LICENSES.txt)
