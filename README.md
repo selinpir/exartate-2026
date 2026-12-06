@@ -126,19 +126,6 @@ npm audit
 
 Proje kapsamında arşiv ayrıştırma, normalizasyon, analiz algoritmaları, güvenlik, gizlilik, erişilebilirlik ve PNG oluşturma testleri bulunmaktadır.
 
-## Performans
-
-Önceki sürümde sentetik verilerle gerçekleştirilen yerel performans ölçümleri:
-
-| Ölçüm | Sonuç |
-|---|---:|
-| Analiz edilen kayıt | 50.000 |
-| Veri boyutu | 8,25 MB |
-| Analiz süresi | 213,5 ms |
-| Örneklenen heap artışı | 0,7 MiB |
-| Worker iptal testi | 200.000 kayıt |
-
-Bu sonuçlar test ortamına özgüdür ve güncel sürüm veya farklı cihazlar için performans garantisi oluşturmaz.
 
 ## Teknik Dokümantasyon
 
