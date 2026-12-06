@@ -131,15 +131,15 @@ Proje kapsamında arşiv ayrıştırma, normalizasyon, analiz algoritmaları, g�
 
 - [Sistem Mimarisi](docs/ARCHITECTURE.md)
 - [Arşiv Formatı](docs/ARCHIVE_FORMAT.md)
-- [Veri Modeli](docs/DATA_MODEL.md)
-- [Analiz Metrikleri](docs/METRICS.md)
-- [Performans ve Erişilebilirlik](docs/PERFORMANCE.md)
-- [Çoklu Dil Desteği](docs/I18N.md)
+- Veri Modeli
+- Analiz Metrikleri
+- Performans ve Erişilebilirlik
+- Çoklu Dil Desteği
 - [Hukuki Dokümantasyon](docs/LEGAL.md)
 
 ## Yayın
 
-Uygulama Cloudflare Workers üzerinde statik olarak barındırılmak üzere tasarlanmıştır.
+Uygulama Cloudflare Workers üzerinde statik olarak barındırılmaktadır.
 
 Arşivlerin yerel analizi, barındırma sağlayıcısının teknik erişim verilerini işlemesinden bağımsızdır.
 
@@ -161,5 +161,4 @@ Kaynak kodlarının herkese açık olması, açık kaynak lisansı verildiği an
 
 ---
 
-**eXartate 2026 | How attached were you?**# exartate-2026
-# exartate-2026
+**eXartate 2026 | How attached were you?**
