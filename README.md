@@ -162,3 +162,12 @@ Kaynak kodlarının herkese açık olması, açık kaynak lisansı verildiği an
 ---
 
 **eXartate 2026 | How attached were you?**
+
+## Ekran Görüntüleri
+
+<p align="center">
+  <img src="images/landing.png" width="30%" alt="Landing Page">
+  <img src="images/era.png" width="30%" alt="Twitter Eras">
+  <img src="images/bingo.png" width="30%" alt="Twitter Bingo">
+</p>
+

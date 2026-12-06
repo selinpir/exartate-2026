@@ -77,3 +77,12 @@ Previous builds passed local security, privacy, Chromium, keyboard, axe, and PNG
 eXartate is an independent project and is not developed, sponsored, or endorsed by X Corp., Twitter, or Spotify. Third-party trademarks belong to their respective owners.
 
 No open-source license is granted for the project's own source code. Dependency copyright and license notices are preserved in [THIRD_PARTY_LICENSES.txt](public/THIRD_PARTY_LICENSES.txt).
+
+## Screenshots
+
+<p align="center">
+  <img src="images/landing.png" width="30%" alt="Landing Page">
+  <img src="images/era.png" width="30%" alt="Twitter Eras">
+  <img src="images/bingo.png" width="30%" alt="Twitter Bingo">
+</p>
+
