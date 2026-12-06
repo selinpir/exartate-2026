@@ -1,0 +1,199 @@
+{
+  "common": {
+    "appName": "eXartate 2026"
+  },
+  "navigation": {},
+  "language": {
+    "switcherLabel": "Interface language",
+    "tr": "Turkish",
+    "en": "English"
+  },
+  "home": {
+    "tagline": "Privacy-first social media analytics.",
+    "status": "Project initialized successfully."
+  },
+  "privacy": {},
+  "errors": {},
+  "archive": {
+    "errors": {
+      "INVALID_TIMEZONE": "The selected time zone is unrecognized.",
+      "INVALID_ANALYSIS_YEAR": "The analysis year is invalid.",
+      "INVALID_NORMALIZATION_INPUT": "The data model could not be validated.",
+      "INVALID_FILE_TYPE": "Select a ZIP file from your device.",
+      "INVALID_ZIP_SIGNATURE": "The file has an invalid ZIP signature.",
+      "CORRUPTED_ARCHIVE": "The archive is damaged or incomplete.",
+      "ENCRYPTED_ARCHIVE": "Encrypted archives are unsupported.",
+      "UNSUPPORTED_COMPRESSION": "This compression method is unsupported.",
+      "ARCHIVE_TOO_LARGE": "The archive or its directory exceeds the size limit.",
+      "ENTRY_TOO_LARGE": "A data file exceeds the uncompressed size limit.",
+      "TOO_MANY_ENTRIES": "The archive contains too many entries.",
+      "TOTAL_SIZE_LIMIT_EXCEEDED": "The extracted data exceeds the total size limit.",
+      "COMPRESSION_RATIO_EXCEEDED": "A file exceeds the compression ratio limit.",
+      "INVALID_ENTRY_PATH": "The archive contains an unsafe path or file type.",
+      "DUPLICATE_ENTRY": "The archive contains conflicting paths.",
+      "INVALID_JSON": "The data file contains invalid JSON.",
+      "INVALID_TWITTER_JS_FORMAT": "The data file has an unexpected Twitter assignment format.",
+      "NO_SUPPORTED_DATA": "No supported data files were found.",
+      "UNSUPPORTED_ARCHIVE_FORMAT": "This ZIP format is unsupported.",
+      "RECORD_LIMIT_EXCEEDED": "The archive exceeds the record limit.",
+      "PROCESSING_TIMEOUT": "Reading the archive timed out.",
+      "PROCESSING_CANCELLED": "Archive reading was cancelled.",
+      "WORKER_ERROR": "The archive worker could not start or stopped unexpectedly."
+    }
+  },
+  "analysis": {},
+  "normalization": {
+    "warnings": {
+      "INVALID_TWEET_ID": "A tweet with an invalid ID was skipped.",
+      "INVALID_LIKE_ID": "A like with an invalid tweet ID was skipped.",
+      "MISSING_TWEET_DATE": "A tweet date is missing.",
+      "INVALID_TWEET_DATE": "A tweet date is invalid.",
+      "INVALID_COUNTER_VALUE": "A counter does not contain a valid whole number.",
+      "INVALID_RELATION": "A tweet relationship could not be verified.",
+      "DUPLICATE_TWEET": "A duplicate tweet was found.",
+      "CONFLICTING_TWEET_RECORD": "Records for the same tweet contain different information.",
+      "DUPLICATE_LIKE": "A duplicate like was found.",
+      "UNKNOWN_TWEET_KIND": "A tweet type could not be determined.",
+      "MISSING_LIKE_DATE": "The date of a like is unknown.",
+      "MISSING_LIKE_AUTHOR": "The author of a liked tweet is unknown.",
+      "UNKNOWN_ARCHIVE_COVERAGE": "The archive coverage end date is unknown.",
+      "NO_VALID_TWEETS_FOR_PERIOD": "No tweets with valid dates were found in the selected period.",
+      "INVALID_SNAPSHOT_COUNT": "An exact account list count could not be verified."
+    }
+  },
+  "activity": {},
+  "engagement": {},
+  "social": {},
+  "textAnalysis": {},
+  "twitterAura": { "title": "Twitter Aura", "score": "Aura Score" },
+  "twitterDna": {},
+  "archetypes": {},
+  "bingo": {},
+  "eras": {},
+  "galaxy": {},
+  "awards": {},
+  "reportCard": {},
+  "museum": {},
+  "passport": {},
+  "extended": {
+    "title": "Extended Wrapped",
+    "subtitle": "Six short scenes from your archive's bonus level.",
+    "unavailable": "Insufficient data",
+    "museum": {
+      "title": "Twitter Museum",
+      "first": "First post",
+      "last": "Last post"
+    },
+    "novel": {
+      "title": "Twitter Novel",
+      "words": "total words",
+      "pages": "estimated pages · 250 words/page"
+    },
+    "clock": {
+      "title": "Twitter Body Clock",
+      "peak": "most active posting hour"
+    },
+    "chaos": {
+      "title": "Chaos Calendar",
+      "posts": "posts"
+    },
+    "emoji": {
+      "title": "Emoji Signature"
+    },
+    "prediction": {
+      "title": "Your 2027 Prediction",
+      "notice": "A playful fiction only; this is not a real prediction.",
+      "prompts": {
+        "midnight_philosopher": "In this 2027 tale, you write the midnight edition.",
+        "reply_goblin": "In your 2027 story, every reply opens a new chapter.",
+        "rt_curator": "Your imaginary 2027 exhibition is a collection of reposts.",
+        "ghost": "In this 2027 tale, yours is the signature that appears between chapters.",
+        "chaos_envoy": "In your imaginary 2027 calendar, every day gets a different format.",
+        "chronicler": "The first page of your fictional 2027 journal awaits."
+      }
+    }
+  },
+  "sharing": {
+    "panelTitle": "Share card",
+    "close": "Close sharing panel",
+    "contentLabel": "Content",
+    "currentStory": "Current story",
+    "summary": "Overall Wrapped summary",
+    "formatLabel": "Format",
+    "storyFormat": "Instagram Story (9:16)",
+    "squareFormat": "Square post (1:1)",
+    "generating": "Preparing the PNG in your browser…",
+    "error": "The PNG could not be created. Please try again.",
+    "shareError": "Sharing could not be completed. You can save the PNG instead.",
+    "previewAlt": "Preview of the share card to be generated",
+    "save": "Save as PNG",
+    "share": "Share",
+    "shareSupported": "This device supports file sharing.",
+    "shareFallback": "If file sharing is unavailable, you can save the PNG instead.",
+    "unavailable": "Insufficient data",
+    "summaryTitle": "Your 2026 Twitter Summary",
+    "summaryKicker": "OVERALL WRAPPED SUMMARY",
+    "storyKicker": "STORY CARD",
+    "independent": "Independent project · Not affiliated with X or Twitter.",
+    "localOnly": "On this device only",
+    "labels": {
+      "totalPosts": "Total posts",
+      "activeDays": "Active days",
+      "dailyAverage": "Daily average",
+      "activeMonth": "Most active month",
+      "totalLikes": "Measurable likes",
+      "totalRetweets": "Measurable reposts",
+      "dna": "Twitter DNA",
+      "aura": "Twitter Aura",
+      "bingo": "Bingo result",
+      "emoji": "Emoji signature",
+      "edition": "Edition",
+      "privacy": "Privacy",
+      "longestStreak": "Longest streak · days",
+      "topWords": "Frequent words",
+      "totalWords": "Total words",
+      "peakHour": "Most active hour",
+      "score": "Score",
+      "replyTargets": "Anonymous reply targets",
+      "connections": "Galaxy connections",
+      "replyCoverage": "Identified / referenced replies",
+      "awards": "Awards",
+      "completedSquares": "Completed squares",
+      "completedLines": "Completed lines",
+      "unknown": "Squares with insufficient data",
+      "firstPost": "First post",
+      "lastPost": "Last post"
+    },
+    "scope": {
+      "dailyAverage": "Per calendar day in the observed span.",
+      "measured": "Counter coverage: {{measured}} / {{eligible}} eligible posts.",
+      "unknownBingo": "{{count}} squares have insufficient data."
+    },
+    "reportSubjects": {
+      "activity": "Activity",
+      "streak": "Streak",
+      "engagement": "Engagement"
+    },
+    "awards": {
+      "streak_keeper": "Streak award · days",
+      "encore": "Repost encore award",
+      "emoji_ink": "Emoji ink"
+    },
+    "characters": {
+      "ghost": "Ghost",
+      "reply_goblin": "Reply Goblin",
+      "rt_curator": "Repost Curator",
+      "midnight_philosopher": "Midnight Philosopher",
+      "chaos_envoy": "Chaos Envoy",
+      "chronicler": "Chronicler"
+    },
+    "auras": {
+      "ghost": "Ghost",
+      "observer": "Observer",
+      "familiar_face": "Familiar Face",
+      "timeline_star": "Timeline Star",
+      "internet_icon": "Internet Icon"
+    }
+  },
+  "export": {}
+}

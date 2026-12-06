@@ -1,0 +1,53 @@
+.dev-preview {
+  max-width: 58rem;
+  padding: 1rem;
+  margin-inline: auto;
+}
+.preview-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+.dev-preview input {
+  max-width: 100%;
+}
+.dev-preview dl > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1rem;
+  padding-block: 0.35rem;
+  border-bottom: 1px solid GrayText;
+}
+.dev-preview dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.dev-preview summary {
+  cursor: pointer;
+  padding-block: 0.4rem;
+}
+.dev-preview th,
+.dev-preview td {
+  text-align: start;
+  padding: 0.25rem;
+}
+.heatmap-scroll {
+  overflow: auto;
+}
+
+.preview-stories-button {
+  width: 100%;
+  margin: 18px 0;
+  padding: 14px;
+  border: 2px solid #14171a;
+  background: #c5ff36;
+  color: #14171a;
+  font: bold 14px monospace;
+  cursor: pointer;
+}
+
+.preview-stories-button:focus-visible {
+  outline: 3px solid #126aa3;
+  outline-offset: 3px;
+}

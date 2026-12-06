@@ -1,0 +1,63 @@
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+.vite/
+.cache/
+.eslintcache
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Real Twitter/X archives and local user data
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+twitter-archive*/
+twitter-data*/
+x-archive*/
+archives/
+local-data/
+user-data/
+private-data/
+*.personal.*
+*.private.*
+tests/personal/
+
+# Extracted archive files
+tweets.js
+tweets-part*.js
+tweet.js
+tweet-part*.js
+direct-messages*.js
+account.js
+profile.js
+follower.js
+following.js
+like.js
+mute.js
+block.js
+
+# Only synthetic, anonymous fixtures may be committed
+tests/fixtures/*
+!tests/fixtures/synthetic/
+!tests/fixtures/synthetic/**

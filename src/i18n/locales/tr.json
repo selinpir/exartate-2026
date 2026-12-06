@@ -1,0 +1,199 @@
+{
+  "common": {
+    "appName": "eXartate 2026"
+  },
+  "navigation": {},
+  "language": {
+    "switcherLabel": "Arayüz dili",
+    "tr": "Türkçe",
+    "en": "İngilizce"
+  },
+  "home": {
+    "tagline": "Gizlilik odaklı sosyal medya analizi.",
+    "status": "Proje başarıyla başlatıldı."
+  },
+  "privacy": {},
+  "errors": {},
+  "archive": {
+    "errors": {
+      "INVALID_TIMEZONE": "Seçilen saat dilimi tanınmıyor.",
+      "INVALID_ANALYSIS_YEAR": "Analiz yılı geçersiz.",
+      "INVALID_NORMALIZATION_INPUT": "Veri modeli doğrulanamadı.",
+      "INVALID_FILE_TYPE": "Cihazınızdan bir ZIP dosyası seçin.",
+      "INVALID_ZIP_SIGNATURE": "Dosya geçerli bir ZIP imzasıyla başlamıyor.",
+      "CORRUPTED_ARCHIVE": "Arşiv bozuk veya eksik.",
+      "ENCRYPTED_ARCHIVE": "Şifreli arşivler desteklenmiyor.",
+      "UNSUPPORTED_COMPRESSION": "Bu sıkıştırma yöntemi desteklenmiyor.",
+      "ARCHIVE_TOO_LARGE": "Arşiv veya dosya dizini boyut sınırını aşıyor.",
+      "ENTRY_TOO_LARGE": "Bir veri dosyası açılmış boyut sınırını aşıyor.",
+      "TOO_MANY_ENTRIES": "Arşivde çok fazla dosya kaydı var.",
+      "TOTAL_SIZE_LIMIT_EXCEEDED": "Açılan veri toplam boyut sınırını aşıyor.",
+      "COMPRESSION_RATIO_EXCEEDED": "Bir dosyanın sıkıştırma oranı güvenlik sınırını aşıyor.",
+      "INVALID_ENTRY_PATH": "Arşiv güvenli olmayan bir dosya yolu veya türü içeriyor.",
+      "DUPLICATE_ENTRY": "Arşivde çakışan dosya yolları var.",
+      "INVALID_JSON": "Veri dosyasındaki JSON okunamadı.",
+      "INVALID_TWITTER_JS_FORMAT": "Veri dosyası beklenen Twitter atama biçimine uymuyor.",
+      "NO_SUPPORTED_DATA": "Arşivde desteklenen veri dosyası bulunamadı.",
+      "UNSUPPORTED_ARCHIVE_FORMAT": "Bu ZIP biçimi desteklenmiyor.",
+      "RECORD_LIMIT_EXCEEDED": "Arşivdeki veri kaydı sayısı sınırı aşıyor.",
+      "PROCESSING_TIMEOUT": "Arşiv okuma süresi doldu.",
+      "PROCESSING_CANCELLED": "Arşiv okuma iptal edildi.",
+      "WORKER_ERROR": "Arşiv okuma işlemi başlatılamadı veya kesildi."
+    }
+  },
+  "analysis": {},
+  "normalization": {
+    "warnings": {
+      "INVALID_TWEET_ID": "Geçersiz kimlikli tweet atlandı.",
+      "INVALID_LIKE_ID": "Geçersiz kimlikli beğeni atlandı.",
+      "MISSING_TWEET_DATE": "Tweet tarihi eksik.",
+      "INVALID_TWEET_DATE": "Tweet tarihi geçersiz.",
+      "INVALID_COUNTER_VALUE": "Sayaç geçerli bir tam sayı içermiyor.",
+      "INVALID_RELATION": "Tweet ilişkisi doğrulanamadı.",
+      "DUPLICATE_TWEET": "Tekrarlanan tweet bulundu.",
+      "CONFLICTING_TWEET_RECORD": "Aynı tweetin kayıtları farklı bilgiler içeriyor.",
+      "DUPLICATE_LIKE": "Tekrarlanan beğeni kaydı bulundu.",
+      "UNKNOWN_TWEET_KIND": "Tweet türü belirlenemedi.",
+      "MISSING_LIKE_DATE": "Beğeni tarihi bilinmiyor.",
+      "MISSING_LIKE_AUTHOR": "Beğenilen tweetin yazarı bilinmiyor.",
+      "UNKNOWN_ARCHIVE_COVERAGE": "Arşivin hangi tarihe kadar veri içerdiği bilinmiyor.",
+      "NO_VALID_TWEETS_FOR_PERIOD": "Seçilen dönemde geçerli tarihli tweet bulunamadı.",
+      "INVALID_SNAPSHOT_COUNT": "Hesap listesi için kesin sayı doğrulanamadı."
+    }
+  },
+  "activity": {},
+  "engagement": {},
+  "social": {},
+  "textAnalysis": {},
+  "twitterAura": { "title": "Twitter Auran", "score": "Aura Skoru" },
+  "twitterDna": {},
+  "archetypes": {},
+  "bingo": {},
+  "eras": {},
+  "galaxy": {},
+  "awards": {},
+  "reportCard": {},
+  "museum": {},
+  "passport": {},
+  "extended": {
+    "title": "Extended Wrapped",
+    "subtitle": "Arşivinin bonus bölümünden altı kısa sahne.",
+    "unavailable": "Veri yetersiz",
+    "museum": {
+      "title": "Twitter Müzesi",
+      "first": "İlk paylaşım",
+      "last": "Son paylaşım"
+    },
+    "novel": {
+      "title": "Twitter Romanı",
+      "words": "toplam kelime",
+      "pages": "tahmini sayfa · 250 kelime/sayfa"
+    },
+    "clock": {
+      "title": "Twitter Beden Saati",
+      "peak": "en aktif paylaşım saati"
+    },
+    "chaos": {
+      "title": "Kaos Takvimi",
+      "posts": "paylaşım"
+    },
+    "emoji": {
+      "title": "Emoji İmzan"
+    },
+    "prediction": {
+      "title": "2027 Tahminin",
+      "notice": "Yalnızca eğlence amaçlı bir kurgu; gerçek bir tahmin değildir.",
+      "prompts": {
+        "midnight_philosopher": "2027 masalında gece vardiyasının kalemi sende.",
+        "reply_goblin": "2027 hikâyende her yanıt yeni bir bölüm açıyor.",
+        "rt_curator": "Kurgusal 2027 sergin yeniden paylaşımlardan oluşuyor.",
+        "ghost": "2027 masalında arada bir görünen imza sana ait.",
+        "chaos_envoy": "Hayalî 2027 takviminde her güne başka bir format düşüyor.",
+        "chronicler": "Kurgusal 2027 günlüğünün ilk sayfası seni bekliyor."
+      }
+    }
+  },
+  "sharing": {
+    "panelTitle": "Paylaşım kartı",
+    "close": "Paylaşım panelini kapat",
+    "contentLabel": "İçerik",
+    "currentStory": "Mevcut hikâye",
+    "summary": "Genel Wrapped özeti",
+    "formatLabel": "Biçim",
+    "storyFormat": "Instagram Story (9:16)",
+    "squareFormat": "Kare gönderi (1:1)",
+    "generating": "PNG tarayıcında hazırlanıyor…",
+    "error": "PNG oluşturulamadı. Tekrar deneyin.",
+    "shareError": "Paylaşım tamamlanamadı. PNG dosyasını kaydedebilirsiniz.",
+    "previewAlt": "Üretilecek paylaşım kartının önizlemesi",
+    "save": "PNG olarak kaydet",
+    "share": "Paylaş",
+    "shareSupported": "Bu cihaz dosya paylaşımını destekliyor.",
+    "shareFallback": "Dosya paylaşımı desteklenmiyorsa PNG olarak kaydedebilirsiniz.",
+    "unavailable": "Veri yetersiz",
+    "summaryTitle": "2026 Twitter Özetin",
+    "summaryKicker": "GENEL WRAPPED ÖZETİ",
+    "storyKicker": "HİKÂYE KARTI",
+    "independent": "Bağımsız proje · X veya Twitter ile bağlantılı değildir.",
+    "localOnly": "Yalnızca bu cihazda",
+    "labels": {
+      "totalPosts": "Toplam paylaşım",
+      "activeDays": "Aktif gün",
+      "dailyAverage": "Günlük ortalama",
+      "activeMonth": "En aktif ay",
+      "totalLikes": "Ölçülebilir beğeni",
+      "totalRetweets": "Ölçülebilir RT",
+      "dna": "Twitter DNA",
+      "aura": "Twitter Aura",
+      "bingo": "Bingo sonucu",
+      "emoji": "Emoji imzası",
+      "edition": "Dönem",
+      "privacy": "Gizlilik",
+      "longestStreak": "En uzun seri · gün",
+      "topWords": "Sık kullanılan kelimeler",
+      "totalWords": "Toplam kelime",
+      "peakHour": "En aktif saat",
+      "score": "Skor",
+      "replyTargets": "Anonim yanıt hedefi",
+      "connections": "Galaksi bağlantısı",
+      "replyCoverage": "Tanımlanan / referans yanıt",
+      "awards": "Ödüller",
+      "completedSquares": "Tamamlanan kutu",
+      "completedLines": "Tamamlanan çizgi",
+      "unknown": "Verisi yetersiz kutu",
+      "firstPost": "İlk paylaşım",
+      "lastPost": "Son paylaşım"
+    },
+    "scope": {
+      "dailyAverage": "Gözlenen aralıktaki takvim günü başına.",
+      "measured": "Sayaç kapsamı: {{measured}} / {{eligible}} uygun paylaşım.",
+      "unknownBingo": "{{count}} kutu için veri yetersiz."
+    },
+    "reportSubjects": {
+      "activity": "Aktivite",
+      "streak": "Seri",
+      "engagement": "Etkileşim"
+    },
+    "awards": {
+      "streak_keeper": "Seri ödülü · gün",
+      "encore": "Tekrar paylaşım ödülü",
+      "emoji_ink": "Emoji mürekkebi"
+    },
+    "characters": {
+      "ghost": "Hayalet",
+      "reply_goblin": "Reply Goblini",
+      "rt_curator": "RT Küratörü",
+      "midnight_philosopher": "Gece Filozofu",
+      "chaos_envoy": "Kaos Elçisi",
+      "chronicler": "Günlükçü"
+    },
+    "auras": {
+      "ghost": "Hayalet",
+      "observer": "Gözlemci",
+      "familiar_face": "Tanıdık Yüz",
+      "timeline_star": "Timeline Yıldızı",
+      "internet_icon": "İnternet İkonu"
+    }
+  },
+  "export": {}
+}
