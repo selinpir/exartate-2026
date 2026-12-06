@@ -71,7 +71,6 @@ The measured synthetic workload processed 50,000 records (8,254,509 bytes) in 21
 
 Previous builds passed local security, privacy, Chromium, keyboard, axe, and PNG checks. The latest export and topic analysis changes require final verification. Cloudflare edge verification, WebKit and physical-device testing, rendered color-contrast verification, and the legal review of technical-log retention and international transfers remain pending. Deployment has not been performed.
 
-See [Security](docs/SECURITY.md), [Legal](docs/LEGAL.md), [Roadmap](docs/ROADMAP.md), and [Development standards](docs/DEVELOPMENT.md).
 
 ## Notices
 

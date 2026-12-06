@@ -133,12 +133,9 @@ Proje kapsamında arşiv ayrıştırma, normalizasyon, analiz algoritmaları, g�
 - [Arşiv Formatı](docs/ARCHIVE_FORMAT.md)
 - [Veri Modeli](docs/DATA_MODEL.md)
 - [Analiz Metrikleri](docs/METRICS.md)
-- [Güvenlik](docs/SECURITY.md)
 - [Performans ve Erişilebilirlik](docs/PERFORMANCE.md)
 - [Çoklu Dil Desteği](docs/I18N.md)
-- [Geliştirme Standartları](docs/DEVELOPMENT.md)
 - [Hukuki Dokümantasyon](docs/LEGAL.md)
-- [Yol Haritası](docs/ROADMAP.md)
 
 ## Yayın
 
